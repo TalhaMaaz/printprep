@@ -1,0 +1,252 @@
+{
+ "builtin_presets": [
+  {
+   "builtin": true,
+   "name": "Clean B&W text",
+   "recipe": {
+    "auto_enhance": false,
+    "color": {
+     "grayscale": false,
+     "saturation": 0.0,
+     "tint": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0
+    },
+    "detail": {
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "sharpness": 20.0,
+     "vignette": 0.0
+    },
+    "light": {
+     "black_point": 0.0,
+     "brightness": 0.0,
+     "brilliance": 0.0,
+     "contrast": 0.0,
+     "exposure": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0
+    },
+    "print": {
+     "deskew": "auto",
+     "despeckle": 50.0,
+     "line_darken": 35.0,
+     "threshold": {
+      "block": 41,
+      "enabled": true,
+      "offset": 12.0
+     },
+     "whiten_background": 90.0
+    },
+    "schema": 1
+   },
+   "slug": "clean-bw"
+  },
+  {
+   "builtin": true,
+   "name": "Color worksheet",
+   "recipe": {
+    "auto_enhance": false,
+    "color": {
+     "grayscale": false,
+     "saturation": 10.0,
+     "tint": 0.0,
+     "vibrance": 25.0,
+     "warmth": 0.0
+    },
+    "detail": {
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "sharpness": 30.0,
+     "vignette": 0.0
+    },
+    "light": {
+     "black_point": 15.0,
+     "brightness": 0.0,
+     "brilliance": 0.0,
+     "contrast": 15.0,
+     "exposure": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0
+    },
+    "print": {
+     "deskew": "auto",
+     "despeckle": 0.0,
+     "line_darken": 20.0,
+     "threshold": {
+      "block": 31,
+      "enabled": false,
+      "offset": 10.0
+     },
+     "whiten_background": 50.0
+    },
+    "schema": 1
+   },
+   "slug": "color-worksheet"
+  },
+  {
+   "builtin": true,
+   "name": "Coloring/tracing",
+   "recipe": {
+    "auto_enhance": false,
+    "color": {
+     "grayscale": true,
+     "saturation": 0.0,
+     "tint": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0
+    },
+    "detail": {
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "sharpness": 30.0,
+     "vignette": 0.0
+    },
+    "light": {
+     "black_point": 30.0,
+     "brightness": 0.0,
+     "brilliance": 0.0,
+     "contrast": 0.0,
+     "exposure": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0
+    },
+    "print": {
+     "deskew": "auto",
+     "despeckle": 60.0,
+     "line_darken": 70.0,
+     "threshold": {
+      "block": 31,
+      "enabled": false,
+      "offset": 10.0
+     },
+     "whiten_background": 90.0
+    },
+    "schema": 1
+   },
+   "slug": "coloring-tracing"
+  },
+  {
+   "builtin": true,
+   "name": "Faint pages",
+   "recipe": {
+    "auto_enhance": false,
+    "color": {
+     "grayscale": false,
+     "saturation": 0.0,
+     "tint": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0
+    },
+    "detail": {
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "sharpness": 40.0,
+     "vignette": 0.0
+    },
+    "light": {
+     "black_point": 35.0,
+     "brightness": 0.0,
+     "brilliance": 0.0,
+     "contrast": 25.0,
+     "exposure": 0.0,
+     "highlights": 0.0,
+     "shadows": -20.0
+    },
+    "print": {
+     "deskew": "auto",
+     "despeckle": 50.0,
+     "line_darken": 60.0,
+     "threshold": {
+      "block": 31,
+      "enabled": false,
+      "offset": 10.0
+     },
+     "whiten_background": 80.0
+    },
+    "schema": 1
+   },
+   "slug": "faint-pages"
+  }
+ ],
+ "project": {
+  "book": {
+   "crop": null,
+   "preset": null,
+   "recipe": {
+    "auto_enhance": false,
+    "color": {
+     "grayscale": false,
+     "saturation": 0.0,
+     "tint": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0
+    },
+    "detail": {
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "sharpness": 0.0,
+     "vignette": 0.0
+    },
+    "light": {
+     "black_point": 0.0,
+     "brightness": 0.0,
+     "brilliance": 0.0,
+     "contrast": 0.0,
+     "exposure": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0
+    },
+    "print": {
+     "deskew": "off",
+     "despeckle": 0.0,
+     "line_darken": 0.0,
+     "threshold": {
+      "block": 31,
+      "enabled": false,
+      "offset": 10.0
+     },
+     "whiten_background": 0.0
+    },
+    "schema": 1
+   }
+  },
+  "compression": {
+   "dpi": null,
+   "preset": "balanced"
+  },
+  "excluded": [],
+  "imposition": {
+   "blanks": "auto",
+   "crop_marks": false,
+   "custom_h_mm": 297.0,
+   "custom_w_mm": 210.0,
+   "duplex": "short",
+   "fit": "scale",
+   "gutter_mm": 8.0,
+   "mode": "none",
+   "orientation": "landscape",
+   "outer_mm": 5.0,
+   "paper": "A4",
+   "trim": {
+    "bottom": 0.0,
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0
+   }
+  },
+  "pages": {},
+  "schema": 1,
+  "source": {
+   "pages": 3,
+   "path": "/x.pdf",
+   "sha256": "abc"
+  }
+ },
+ "slugs": {
+  "  My Preset!! 2 ": "my-preset-2",
+  "---": "preset",
+  "Faint pages": "faint-pages",
+  "\u00c4\u00d6": "preset"
+ }
+}

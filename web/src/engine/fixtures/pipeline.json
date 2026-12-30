@@ -1,0 +1,1274 @@
+{
+ "inputs": {
+  "scan": {
+   "file": "in_scan.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ],
+   "ppi": 63.08571428571429
+  },
+  "mixed": {
+   "file": "in_mixed.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ],
+   "ppi": 63.08571428571429
+  }
+ },
+ "cases": [
+  {
+   "name": "exposure",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 40.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_exposure.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "exposure_neg",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": -60.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_exposure_neg.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "contrast_bp",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 60.0,
+     "brightness": 0.0,
+     "black_point": 35.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_contrast_bp.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "contrast_neg",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": -50.0,
+     "brightness": 0.0,
+     "black_point": -40.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_contrast_neg.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "shadows_hl",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 30.0,
+     "shadows": -30.0,
+     "contrast": 0.0,
+     "brightness": 20.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_shadows_hl.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "brilliance",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 60.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_brilliance.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "warmth_tint",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 50.0,
+     "tint": -30.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_warmth_tint.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "saturation",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 50.0,
+     "vibrance": 40.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_saturation.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "desaturate",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": -70.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_desaturate.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "grayscale",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": true
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_grayscale.raw.gz",
+   "shape": [
+    520,
+    368
+   ]
+  },
+  {
+   "name": "sharpness",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 60.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_sharpness.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "definition",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 70.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_definition.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "denoise",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 50.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_denoise.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "vignette",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 60.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_vignette.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "vignette_neg",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": -50.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_vignette_neg.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "whiten",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 80.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_whiten.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "line_darken",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 70.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_line_darken.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "despeckle",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 80.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_despeckle.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "threshold",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": true,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_threshold.raw.gz",
+   "shape": [
+    520,
+    368
+   ]
+  },
+  {
+   "name": "auto",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": true,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_auto.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "deskew",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "auto",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_deskew.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "crop",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 0.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 0.0,
+     "line_darken": 0.0,
+     "despeckle": 0.0,
+     "deskew": "off",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": {
+    "x": 0.1,
+    "y": 0.05,
+    "w": 0.8,
+    "h": 0.85,
+    "angle": 2.0
+   },
+   "file": "out_crop.raw.gz",
+   "shape": [
+    442,
+    294,
+    3
+   ]
+  },
+  {
+   "name": "preset_faint",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": -20.0,
+     "contrast": 25.0,
+     "brightness": 0.0,
+     "black_point": 35.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 40.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 80.0,
+     "line_darken": 60.0,
+     "despeckle": 50.0,
+     "deskew": "auto",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_preset_faint.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "preset_cleanbw",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 0.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 20.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 90.0,
+     "line_darken": 35.0,
+     "despeckle": 50.0,
+     "deskew": "auto",
+     "threshold": {
+      "enabled": true,
+      "block": 41,
+      "offset": 12.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_preset_cleanbw.raw.gz",
+   "shape": [
+    520,
+    368
+   ]
+  },
+  {
+   "name": "preset_color",
+   "input": "mixed",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 15.0,
+     "brightness": 0.0,
+     "black_point": 15.0
+    },
+    "color": {
+     "saturation": 10.0,
+     "vibrance": 25.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": false
+    },
+    "detail": {
+     "sharpness": 30.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 50.0,
+     "line_darken": 20.0,
+     "despeckle": 0.0,
+     "deskew": "auto",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_preset_color.raw.gz",
+   "shape": [
+    520,
+    368,
+    3
+   ]
+  },
+  {
+   "name": "preset_coloring",
+   "input": "scan",
+   "recipe": {
+    "schema": 1,
+    "auto_enhance": false,
+    "light": {
+     "exposure": 0.0,
+     "brilliance": 0.0,
+     "highlights": 0.0,
+     "shadows": 0.0,
+     "contrast": 0.0,
+     "brightness": 0.0,
+     "black_point": 30.0
+    },
+    "color": {
+     "saturation": 0.0,
+     "vibrance": 0.0,
+     "warmth": 0.0,
+     "tint": 0.0,
+     "grayscale": true
+    },
+    "detail": {
+     "sharpness": 30.0,
+     "definition": 0.0,
+     "noise_reduction": 0.0,
+     "vignette": 0.0
+    },
+    "print": {
+     "whiten_background": 90.0,
+     "line_darken": 70.0,
+     "despeckle": 60.0,
+     "deskew": "auto",
+     "threshold": {
+      "enabled": false,
+      "block": 31,
+      "offset": 10.0
+     }
+    }
+   },
+   "crop": null,
+   "file": "out_preset_coloring.raw.gz",
+   "shape": [
+    520,
+    368
+   ]
+  }
+ ]
+}

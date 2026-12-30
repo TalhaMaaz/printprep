@@ -1,0 +1,11 @@
+{
+  "name": "Coloring/tracing",
+  "builtin": true,
+  "recipe": {
+    "schema": 1,
+    "light": { "black_point": 30 },
+    "color": { "grayscale": true },
+    "detail": { "sharpness": 30 },
+    "print": { "whiten_background": 90, "line_darken": 70, "despeckle": 60, "deskew": "auto" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Faint pages",
+  "builtin": true,
+  "recipe": {
+    "schema": 1,
+    "light": { "black_point": 35, "contrast": 25, "shadows": -20 },
+    "detail": { "sharpness": 40 },
+    "print": { "whiten_background": 80, "line_darken": 60, "despeckle": 50, "deskew": "auto" }
+  }
+}

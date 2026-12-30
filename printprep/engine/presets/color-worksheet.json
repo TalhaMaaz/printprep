@@ -1,0 +1,11 @@
+{
+  "name": "Color worksheet",
+  "builtin": true,
+  "recipe": {
+    "schema": 1,
+    "light": { "black_point": 15, "contrast": 15 },
+    "color": { "saturation": 10, "vibrance": 25 },
+    "detail": { "sharpness": 30 },
+    "print": { "whiten_background": 50, "line_darken": 20, "deskew": "auto" }
+  }
+}

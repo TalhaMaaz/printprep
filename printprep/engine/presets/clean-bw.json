@@ -1,0 +1,15 @@
+{
+  "name": "Clean B&W text",
+  "builtin": true,
+  "recipe": {
+    "schema": 1,
+    "detail": { "sharpness": 20 },
+    "print": {
+      "whiten_background": 90,
+      "line_darken": 35,
+      "despeckle": 50,
+      "deskew": "auto",
+      "threshold": { "enabled": true, "block": 41, "offset": 12 }
+    }
+  }
+}
